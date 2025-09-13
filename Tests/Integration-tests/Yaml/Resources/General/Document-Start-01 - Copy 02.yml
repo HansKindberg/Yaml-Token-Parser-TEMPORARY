@@ -1,0 +1,5 @@
+# From https://yaml.org/spec/1.2.2/#912-document-markers
+--- !!set
+? Mark McGwire
+? Sammy Sosa
+? Ken Griffey
